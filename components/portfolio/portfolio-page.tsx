@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowDownRight, ArrowUpRight, AtSign, Layers3, MoveUpRight } from "lucide-react"
+import { ArrowDownRight, ArrowUpRight, AtSign, Layers3, MoveUpRight } from "lucide-react"
 
 const projects = [
   {
@@ -64,7 +64,6 @@ function Hero() {
       <h1>Кривошеин<br /><span>Кирилл</span> Иванович<span className="hero-period">.</span></h1>
       <div className="hero-bottom">
         <p className="hero-description">Пространство для проектов,<br />идей и хорошей работы.</p>
-        <a className="hero-scroll" href="#projects"><span>ЛИСТАЙТЕ НИЖЕ</span><ArrowDown size={16} /></a>
         <p className="hero-index">RU <span>·</span> PORTFOLIO</p>
       </div>
     </section>

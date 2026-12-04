@@ -98,7 +98,7 @@
 .portfolio-nav a:hover, .contact-link:hover { color: var(--primary); }
 .nav-contact { display: flex; align-items: center; gap: 8px; }
 .portfolio-hero { min-height: 670px; position: relative; display: flex; flex-direction: column; justify-content: center; padding-block: 104px 72px; }
-.hero-eyebrow, .section-kicker, .hero-scroll, .hero-index, .project-meta, .identity-caption, .experience-tag, .experience-bottom, .portfolio-footer { font-family: var(--font-jetbrains), monospace; }
+.hero-eyebrow, .section-kicker, .hero-index, .project-meta, .identity-caption, .experience-tag, .experience-bottom, .portfolio-footer { font-family: var(--font-jetbrains), monospace; }
 .hero-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 10px; letter-spacing: .08em; color: var(--muted-foreground); }
 .availability-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
 .hero-year { margin-left: 12px; padding-left: 20px; border-left: 1px solid var(--border); }
@@ -106,8 +106,6 @@
 .portfolio-hero h1 span:not(.hero-period) { color: var(--primary); font-style: italic; }
 .hero-bottom { display: flex; align-items: flex-end; justify-content: space-between; width: 75%; }
 .hero-description { margin: 0; font-size: 17px; line-height: 1.5; }
-.hero-scroll { display: flex; align-items: center; gap: 10px; font-size: 9px; letter-spacing: .12em; color: var(--muted-foreground); }
-.hero-scroll svg { color: var(--primary); }
 .hero-index { margin: 0; font-size: 9px; color: var(--muted-foreground); letter-spacing: .08em; }
 .hero-index span { color: var(--primary); }
 .portfolio-projects { padding-block: 102px 132px; }
@@ -200,7 +198,6 @@
   .portfolio-hero h1 { margin-block: 28px 36px; font-size: clamp(52px, 13.7vw, 78px); line-height: .88; }
   .hero-bottom { width: 100%; align-items: flex-start; flex-wrap: wrap; gap: 25px 12px; }
   .hero-description { width: 60%; font-size: 15px; }
-  .hero-scroll { margin-left: auto; font-size: 8px; }
   .hero-index { width: 100%; }
   .portfolio-projects { padding-block: 70px 85px; }
   .section-heading { display: block; margin-bottom: 33px; }
