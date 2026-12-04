@@ -4,7 +4,7 @@ const projects = [
   {
     number: "01",
     title: "Цифровой продукт",
-    type: "Концепт · интерфейс",
+    type: "Концепция · интерфейс",
     className: "project-visual--product",
     visual: (
       <div className="product-preview" aria-hidden="true">
@@ -18,7 +18,7 @@ const projects = [
   {
     number: "02",
     title: "Визуальная система",
-    type: "Концепт · айдентика",
+    type: "Айдентика · дизайн-система",
     className: "project-visual--identity",
     visual: (
       <div className="identity-preview" aria-hidden="true">
@@ -30,8 +30,8 @@ const projects = [
   },
   {
     number: "03",
-    title: "Пользовательский опыт",
-    type: "UX-концепция · прототип",
+    title: "Опыт для людей",
+    type: "Исследование · прототип",
     className: "project-visual--experience",
     visual: (
       <div className="experience-preview" aria-hidden="true">
@@ -60,7 +60,7 @@ function Navigation() {
 function Hero() {
   return (
     <section className="portfolio-hero" id="top">
-      <div className="hero-eyebrow"><span className="availability-dot" /> ЛИЧНОЕ ПОРТФОЛИО <span className="hero-year">2026</span></div>
+      <div className="hero-eyebrow"><span className="availability-dot" /> ЛИЧНОЕ ПОРТФОЛИО <span className="hero-year">2025 — 2026</span></div>
       <h1>Кривошеин<br /><span>Кирилл</span> Иванович<span className="hero-period">.</span></h1>
       <div className="hero-bottom">
         <p className="hero-description">Пространство для проектов,<br />идей и хорошей работы.</p>
@@ -90,7 +90,7 @@ function Projects() {
     <section className="portfolio-projects section-wrap" id="projects">
       <div className="section-heading">
         <div><span className="section-kicker">01 / ИЗБРАННОЕ</span><h2>От идеи<br />к <em>форме.</em></h2></div>
-        <p>Концепции и проекты, в которых идея постепенно обретает форму, структуру и собственный характер.</p>
+        <p>Здесь появятся проекты, над которыми я работал. Пока это место для будущих историй.</p>
       </div>
       <div className="projects-grid">{projects.map((project) => <ProjectCard key={project.number} project={project} />)}</div>
     </section>
@@ -104,8 +104,8 @@ function About() {
         <span className="section-kicker">02 / ОБО МНЕ</span>
         <div className="about-copy">
           <h2>Любопытство —<br />хорошее <em>начало.</em></h2>
-          <p>Я Кирилл Кривошеин. Это моё портфолио — пространство для проектов, идей и экспериментов, которыми хочется поделиться.</p>
-          <p className="about-note">Портфолио будет пополняться новыми работами.</p>
+          <p>Я Кирилл. Это мой личный сайт — место, где со временем соберутся проекты, наблюдения и то, чем мне хочется поделиться.</p>
+          <p className="about-note">Сейчас наполняю портфолио. Скоро здесь будет больше.</p>
         </div>
         <div className="about-signature">К<span>.</span></div>
       </div>
@@ -118,8 +118,8 @@ function Contact() {
     <section className="portfolio-contact section-wrap" id="contact">
       <div className="contact-top"><span className="section-kicker">03 / КОНТАКТ</span><AtSign size={18} /></div>
       <h2>Есть идея?<br /><em>Давайте обсудим.</em></h2>
-      <p>Есть идея или предложение? Буду рад обсудить детали и возможное сотрудничество.</p>
-      <a className="contact-link" href="#projects">Посмотреть проекты <ArrowUpRight size={16} /></a>
+      <p>Добавьте удобный способ связи — и этот раздел станет точкой для новых разговоров.</p>
+      <a className="contact-link" href="#top">Вернуться наверх <ArrowUpRight size={16} /></a>
     </section>
   )
 }
