@@ -167,6 +167,7 @@
 .contact-top { display: flex; justify-content: space-between; align-items: center; color: var(--primary); }
 .portfolio-contact h2 { margin-top: 40px; font-size: clamp(58px, 8vw, 106px); }
 .portfolio-contact > p { max-width: 390px; margin: 26px 0 28px; color: var(--muted-foreground); font-size: 14px; line-height: 1.65; }
+.contact-methods { display: flex; flex-wrap: wrap; gap: 16px 24px; }
 .contact-link { display: inline-flex; align-items: center; gap: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--primary); font-size: 13px; transition: color 180ms ease; }
 .contact-link svg { color: var(--primary); }
 .portfolio-footer { display: flex; align-items: center; justify-content: space-between; min-height: 75px; border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: 8px; letter-spacing: .06em; }

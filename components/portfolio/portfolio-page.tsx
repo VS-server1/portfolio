@@ -118,8 +118,13 @@ function Contact() {
     <section className="portfolio-contact section-wrap" id="contact">
       <div className="contact-top"><span className="section-kicker">03 / КОНТАКТ</span><AtSign size={18} /></div>
       <h2>Есть идея?<br /><em>Давайте обсудим.</em></h2>
-      <p>Добавьте удобный способ связи — и этот раздел станет точкой для новых разговоров.</p>
-      <a className="contact-link" href="#top">Вернуться наверх <ArrowUpRight size={16} /></a>
+      <p>Свяжитесь со мной удобным способом — буду рад обсудить вашу идею.</p>
+      <div className="contact-methods" aria-label="Способы связи">
+        <a className="contact-link" href="https://t.me/Maffishka" target="_blank" rel="noreferrer">Telegram @Maffishka <ArrowUpRight size={16} /></a>
+        <a className="contact-link" href="https://vk.ru/maffishka" target="_blank" rel="noreferrer">ВКонтакте <ArrowUpRight size={16} /></a>
+        <a className="contact-link" href="tel:+79832637336">+7 983 263-73-36 <ArrowUpRight size={16} /></a>
+        <a className="contact-link" href="mailto:krivosheinkirill2006@gmail.com">krivosheinkirill2006@gmail.com <ArrowUpRight size={16} /></a>
+      </div>
     </section>
   )
 }
