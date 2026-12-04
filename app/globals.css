@@ -98,7 +98,7 @@
 .portfolio-nav a:hover, .contact-link:hover { color: var(--primary); }
 .nav-contact { display: flex; align-items: center; gap: 8px; }
 .portfolio-hero { min-height: 670px; position: relative; display: flex; flex-direction: column; justify-content: center; padding-block: 104px 72px; }
-.hero-eyebrow, .section-kicker, .hero-scroll, .hero-index, .hero-side-note, .project-meta, .identity-caption, .experience-tag, .experience-bottom, .portfolio-footer { font-family: var(--font-jetbrains), monospace; }
+.hero-eyebrow, .section-kicker, .hero-scroll, .hero-index, .project-meta, .identity-caption, .experience-tag, .experience-bottom, .portfolio-footer { font-family: var(--font-jetbrains), monospace; }
 .hero-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 10px; letter-spacing: .08em; color: var(--muted-foreground); }
 .availability-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
 .hero-year { margin-left: 12px; padding-left: 20px; border-left: 1px solid var(--border); }
@@ -110,7 +110,6 @@
 .hero-scroll svg { color: var(--primary); }
 .hero-index { margin: 0; font-size: 9px; color: var(--muted-foreground); letter-spacing: .08em; }
 .hero-index span { color: var(--primary); }
-.hero-side-note { position: absolute; right: 0; top: 48%; writing-mode: vertical-rl; font-size: 9px; line-height: 1.7; letter-spacing: .12em; color: var(--muted-foreground); }
 .portfolio-projects { padding-block: 102px 132px; }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 55px; }
 .section-kicker { font-size: 10px; letter-spacing: .08em; color: var(--muted-foreground); }
@@ -181,7 +180,6 @@
   .portfolio-hero { min-height: 590px; padding-block: 85px 65px; }
   .portfolio-hero h1 { font-size: clamp(58px, 13vw, 100px); }
   .hero-bottom { width: 88%; }
-  .hero-side-note { display: none; }
   .projects-grid { grid-template-columns: 1fr 1fr; }
   .project-card:last-child { grid-column: 1 / -1; }
   .project-card:last-child .project-visual { min-height: 380px; }

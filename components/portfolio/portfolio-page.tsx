@@ -67,7 +67,6 @@ function Hero() {
         <a className="hero-scroll" href="#projects"><span>ЛИСТАЙТЕ НИЖЕ</span><ArrowDown size={16} /></a>
         <p className="hero-index">RU <span>·</span> PORTFOLIO</p>
       </div>
-      <div className="hero-side-note">ДЕЛАЮ ИДЕИ<br />ВИДИМЫМИ</div>
     </section>
   )
 }
