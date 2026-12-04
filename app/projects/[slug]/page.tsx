@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowLeft, ArrowRight } from "lucide-react"
@@ -50,8 +51,16 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </dl>
         </header>
 
-        <div className={`mt-14 flex aspect-[16/9] items-end rounded-lg p-8 md:p-12 ${project.tileClassName}`} aria-hidden="true">
-          <span className="font-serif text-8xl leading-none opacity-90 md:text-9xl">{project.number}</span>
+        <div className={`relative mt-14 flex aspect-[16/9] items-end overflow-hidden rounded-lg p-8 md:p-12 ${project.tileClassName}`}>
+          <Image
+            src={project.imageSrc}
+            alt={project.imageAlt}
+            fill
+            sizes="(max-width: 767px) 100vw, 1152px"
+            className="object-cover"
+          />
+          <span className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/10" aria-hidden="true" />
+          <span className="relative font-serif text-8xl leading-none text-primary-foreground opacity-90 md:text-9xl" aria-hidden="true">{project.number}</span>
         </div>
 
         <div className="mt-14 max-w-2xl">
