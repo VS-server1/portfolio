@@ -1,9 +1,11 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { ProjectCard } from "@/components/portfolio/project-card"
-import { projects } from "@/components/portfolio/projects"
+import { getProjects } from "@/components/portfolio/projects"
 
-export default function HomePage() {
+export default async function HomePage() {
+  const projects = await getProjects()
+
   return (
     <main className="flex-1">
       <section className="mx-auto flex max-w-6xl flex-col gap-10 px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-28">
@@ -54,7 +56,7 @@ export default function HomePage() {
         <div className="mb-10 flex items-end justify-between gap-6">
           <div>
             <h2 id="projects-heading" className="font-sans text-4xl leading-none md:text-6xl">
-              Работы<span className="text-primary">.</span>
+              Проекты<span className="text-primary">.</span>
             </h2>
           </div>
         </div>

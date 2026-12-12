@@ -3,17 +3,18 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowLeft, ArrowRight } from "lucide-react"
 import type { Metadata } from "next"
-import { getProject, projects } from "@/components/portfolio/projects"
+import { getProject, getProjects } from "@/components/portfolio/projects"
 
 type ProjectPageProps = { params: Promise<{ slug: string }> }
 
-export function generateStaticParams() {
+export async function generateStaticParams() {
+  const projects = await getProjects()
   return projects.map((project) => ({ slug: project.slug }))
 }
 
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const { slug } = await params
-  const project = getProject(slug)
+  const project = await getProject(slug)
   return {
     title: project ? `${project.title} — Кривошеин Кирилл Иванович` : "Проект не найден",
     description: project?.summary,
@@ -22,11 +23,11 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
 
 export default async function ProjectPage({ params }: ProjectPageProps) {
   const { slug } = await params
-  const project = getProject(slug)
+  const [project, projects] = await Promise.all([getProject(slug), getProjects()])
 
-  if (!project) notFound()
+  if (!project || projects.length === 0) notFound()
 
-  const currentIndex = projects.indexOf(project)
+  const currentIndex = projects.findIndex((item) => item.slug === project.slug)
   const nextProject = projects[(currentIndex + 1) % projects.length]
 
   return (
@@ -51,7 +52,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </dl>
         </header>
 
-        <div className={`relative mt-14 flex aspect-[16/9] items-end overflow-hidden rounded-lg p-8 md:p-12 ${project.tileClassName}`}>
+        <div className="relative mt-14 flex aspect-[16/9] items-end overflow-hidden rounded-lg bg-muted p-8 md:p-12">
           <Image
             src={project.imageSrc}
             alt={project.imageAlt}
