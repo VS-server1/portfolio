@@ -21,12 +21,12 @@ export function ProjectCard({ project }: { project: Project }) {
         />
         <span className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/10 to-foreground/20" aria-hidden="true" />
         <span className="relative flex items-start justify-between text-primary-foreground">
-          <span className="font-serif text-5xl leading-none">{project.number}</span>
+          <span className="font-sans text-5xl leading-none">{project.number}</span>
           <span className="grid size-10 place-items-center rounded-full bg-background text-foreground transition-transform duration-300 group-hover:rotate-45">
             <ArrowUpRight size={18} aria-hidden="true" />
           </span>
         </span>
-        <span className="relative font-serif text-3xl leading-tight text-primary-foreground md:text-4xl">{project.title}</span>
+        <span className="relative font-sans text-3xl leading-tight text-primary-foreground md:text-4xl">{project.title}</span>
       </Link>
       <div className="mt-4 flex items-center justify-between gap-4 text-sm text-muted-foreground">
         <span>{project.type}</span>
