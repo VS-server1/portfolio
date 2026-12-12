@@ -44,18 +44,16 @@ export default function HomePage() {
         </div>
         <div className="flex flex-col gap-6 text-lg leading-relaxed">
           <p>
-            Я Кирилл. Это мой личный сайт — место, где со временем соберутся проекты, наблюдения и то, чем мне хочется поделиться.
+            Я начинающий программист. Учусь писать код, создаю свои первые проекты и постоянно развиваюсь в разработке. Мне нравится разбираться в том, как всё устроено, и превращать идеи в работающие программы. Сейчас я осваиваю современные технологии и набираюсь практики на учебных и личных проектах. Не боюсь сложных задач и ошибок — именно на них и учишься лучше всего.
           </p>
-          <p className="text-muted-foreground">Сейчас наполняю портфолио. Скоро здесь будет больше.</p>
         </div>
       </section>
 
       <section id="projects" className="mx-auto max-w-6xl scroll-mt-24 px-5 pb-24 pt-8 md:px-10 md:pb-28" aria-labelledby="projects-heading">
         <div className="mb-10 flex items-end justify-between gap-6">
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-primary">Работы</p>
-            <h2 id="projects-heading" className="mt-3 font-sans text-4xl leading-none md:text-6xl">
-              Проекты<span className="text-primary">.</span>
+            <h2 id="projects-heading" className="font-sans text-4xl leading-none md:text-6xl">
+              Работы<span className="text-primary">.</span>
             </h2>
           </div>
         </div>
