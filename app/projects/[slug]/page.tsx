@@ -41,7 +41,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             <p className="rise-in text-sm uppercase tracking-[0.2em] text-primary">
               {project.number} · {project.type}
             </p>
-            <h1 className="rise-in-delay mt-4 font-serif text-6xl leading-none md:text-8xl">{project.title}</h1>
+            <h1 className="rise-in-delay mt-4 font-sans text-6xl leading-none md:text-8xl">{project.title}</h1>
           </div>
           <dl className="rise-in-delay grid grid-cols-2 gap-x-10 gap-y-2 text-sm md:text-right">
             <dt className="text-muted-foreground">Год</dt>
@@ -60,7 +60,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             className="object-cover"
           />
           <span className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-transparent to-foreground/10" aria-hidden="true" />
-          <span className="relative font-serif text-8xl leading-none text-primary-foreground opacity-90 md:text-9xl" aria-hidden="true">{project.number}</span>
+          <span className="relative font-sans text-8xl leading-none text-primary-foreground opacity-90 md:text-9xl" aria-hidden="true">{project.number}</span>
         </div>
 
         <div className="mt-14 max-w-2xl">
@@ -71,7 +71,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <Link href={`/projects/${nextProject.slug}`} className="group flex items-center justify-between gap-6">
             <span>
               <span className="block text-sm text-muted-foreground">Следующий проект</span>
-              <span className="mt-2 block font-serif text-4xl leading-tight group-hover:text-primary md:text-5xl">{nextProject.title}</span>
+              <span className="mt-2 block font-sans text-4xl leading-tight group-hover:text-primary md:text-5xl">{nextProject.title}</span>
             </span>
             <ArrowRight size={28} aria-hidden="true" className="shrink-0 text-primary transition-transform group-hover:translate-x-1" />
           </Link>

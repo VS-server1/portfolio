@@ -12,7 +12,7 @@ export default function ContactPage() {
     <main className="flex-1">
       <section className="mx-auto max-w-6xl px-5 pb-24 pt-16 md:px-10 md:pt-24">
         <p className="rise-in text-sm uppercase tracking-[0.2em] text-primary">Контакты</p>
-        <h1 className="rise-in-delay mt-4 font-serif text-6xl leading-none md:text-8xl">
+        <h1 className="rise-in-delay mt-4 font-sans text-6xl leading-none md:text-8xl">
           Есть идея?
           <br />
           <span className="italic text-primary">Давайте обсудим.</span>
