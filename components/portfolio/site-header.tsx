@@ -1,10 +1,6 @@
 import Link from "next/link"
 
-const navItems = [
-  { href: "/#projects", label: "Проекты" },
-  { href: "/#about", label: "Обо мне" },
-  { href: "/contact", label: "Контакты" },
-]
+const navItems = [{ href: "/contact", label: "Контакты" }]
 
 export function SiteHeader() {
   return (

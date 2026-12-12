@@ -58,9 +58,6 @@ export default function HomePage() {
               Проекты<span className="text-primary">.</span>
             </h2>
           </div>
-          <Link href="/contact" className="hidden text-sm text-primary underline-offset-4 hover:underline md:inline">
-            Обсудить проект
-          </Link>
         </div>
         <div className="grid gap-x-6 gap-y-12 md:grid-cols-2">
           {projects.map((project) => (
