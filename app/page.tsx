@@ -1,11 +1,8 @@
 import Link from "next/link"
-import { ArrowRight } from "lucide-react"
-import { ProjectCard } from "@/components/portfolio/project-card"
-import { getProjects } from "@/components/portfolio/projects"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
+import { contacts } from "@/components/portfolio/contacts"
 
-export default async function HomePage() {
-  const projects = await getProjects()
-
+export default function HomePage() {
   return (
     <main className="flex-1">
       <section className="mx-auto flex max-w-6xl flex-col gap-10 px-5 pb-20 pt-16 md:px-10 md:pb-28 md:pt-28">
@@ -22,13 +19,13 @@ export default async function HomePage() {
           </p>
           <div className="flex flex-wrap gap-3">
             <Link
-              href="#projects"
+              href="/projects"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
             >
               Смотреть проекты <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <Link
-              href="/contact"
+              href="#contact"
               className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium transition-colors hover:border-primary hover:text-primary"
             >
               Связаться
@@ -52,18 +49,36 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section id="projects" className="mx-auto max-w-6xl scroll-mt-24 px-5 pb-24 pt-8 md:px-10 md:pb-28" aria-labelledby="projects-heading">
-        <div className="mb-10 flex items-end justify-between gap-6">
+      <section
+        id="contact"
+        className="mx-auto max-w-6xl scroll-mt-24 border-t border-border px-5 py-16 md:px-10 md:py-20"
+        aria-labelledby="contact-heading"
+      >
+        <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
           <div>
-            <h2 id="projects-heading" className="font-sans text-4xl leading-none md:text-6xl">
-              Проекты<span className="text-primary">.</span>
+            <p className="text-sm uppercase tracking-[0.2em] text-primary">Контакты</p>
+            <h2 id="contact-heading" className="mt-4 font-sans text-4xl leading-tight md:text-6xl">
+              Есть идея? <span className="italic text-primary">Давайте обсудим.</span>
             </h2>
           </div>
-        </div>
-        <div className="grid gap-x-6 gap-y-12 md:grid-cols-2">
-          {projects.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
+          <ul className="divide-y divide-border border-y border-border">
+            {contacts.map((contact) => (
+              <li key={contact.label}>
+                <a
+                  href={contact.href}
+                  target={contact.href.startsWith("http") ? "_blank" : undefined}
+                  rel={contact.href.startsWith("http") ? "noreferrer" : undefined}
+                  className="group flex items-center justify-between gap-4 py-5 transition-colors hover:text-primary"
+                >
+                  <span className="shrink-0 text-sm text-muted-foreground">{contact.label}</span>
+                  <span className="flex min-w-0 items-center gap-2 text-right text-base sm:text-lg md:text-2xl">
+                    <span className="break-all">{contact.value}</span>
+                    <ArrowUpRight size={18} aria-hidden="true" className="shrink-0 text-primary transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </main>
