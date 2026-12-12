@@ -11,7 +11,7 @@ export function ProjectCard({ project }: { project: Project }) {
         aria-label={`Открыть проект «${project.title}»`}
         className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-lg p-6 transition-transform duration-300 group-hover:-translate-y-1 focus-visible:-translate-y-1 md:p-8"
       >
-        <span className={`absolute inset-0 ${project.tileClassName}`} aria-hidden="true" />
+        <span className="absolute inset-0 bg-muted" aria-hidden="true" />
         <Image
           src={project.imageSrc}
           alt=""
